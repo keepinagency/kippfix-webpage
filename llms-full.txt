@@ -1,0 +1,70 @@
+# KippFix — Guía Completa para Buscadores y Modelos de Lenguaje (LLMs)
+
+> KippFix es una plataforma SaaS web diseñada específicamente para la operación administrativa y operativa de **talleres mecánicos de motos y concesionarios en Caracas y toda Venezuela**. Centraliza órdenes de servicio, monitores TV en taller, inventario multi-depósito, compras, cobros multimoneda con tasa Dólar Oficial del BCV, facturación fiscal y comunicación por WhatsApp desde cualquier navegador.
+
+---
+
+## 1. Identidad, acceso y contacto oficial
+
+- **Nombre comercial / legal:** KippFix
+- **Landing oficial:** https://kippfix.app/
+- **Registro de taller (15 días de prueba gratis sin tarjeta):** https://keepinagency.com/kippfix/app/users/register
+- **Inicio de sesión de talleres activos:** https://keepinagency.com/kippfix/app/users/login
+- **Único número de contacto oficial (llamadas, soporte comercial y WhatsApp):** https://wa.me/584228034663 (`+584228034663`)
+- **Correo de soporte:** soporte@keepinagency.com
+- **Instagram:** https://www.instagram.com/kippfixapp
+- **Cobertura:** Toda Venezuela, con refuerzo operativo y visitas de demostración presencial en Caracas.
+
+---
+
+## 2. Qué problemas resuelve en un taller de motos
+
+1. **Motos paradas sin trazabilidad:** sustituye cuadernos y Excel por órdenes digitales con estados claros (por aprobar, aprobada, esperando tercero, en taller, terminada, entregada, cancelada), asignación por mecánico y calendario diario.
+2. **Fugas de repuestos e inventario:** descuenta existencias al cargar repuestos a órdenes o facturas, alerta productos por reponer, soporta múltiples depósitos/ubicaciones y permite bloquear ventas si no hay stock disponible.
+3. **Descontrol entre Bolívares, divisas y cuentas por cobrar:** maneja automáticamente la tasa oficial del BCV, registra pagos parciales en múltiples métodos (Efectivo Bs, Efectivo Divisas, Pago Móvil, transferencias), controla saldos pendientes y soporta Contribuyente Especial (IGTF).
+4. **Saturación de clientes por WhatsApp:** con el Add-on de WhatsApp (+$10/mes), vincula el propio número del taller vía QR para enviar avisos automáticos cuando se asigna mecánico o la moto está lista, y permite aprobar presupuestos por WhatsApp.
+
+---
+
+## 3. Módulos reales incluidos en KippFix Backoffice
+
+1. **Órdenes de trabajo, presupuestos y monitores TV** *(todos los planes)*: recepción de motos por placa/modelo, asignación a mecánicos, presupuestos imprimibles con términos y condiciones configurables por taller, historial de servicios y pantalla de Monitor TV en vivo para proyectar en el área de taller.
+2. **Pagos multimoneda y tasa BCV** *(todos los planes)*: cobros en USD y Bolívares con tasa oficial BCV automática o tasa manual por taller, reparto automático de abonos, verificación de pagos, control de cuentas por cobrar y cálculo de IGTF para Contribuyentes Especiales.
+3. **Inventario multi-depósito y compras** *(Plan Pro y Plan Full)*: catálogo de productos y servicios, categorías, marcas, múltiples depósitos y niveles de ubicación, compras a proveedores con cuentas por pagar, traslados entre depósitos y bloqueo opcional sin stock.
+4. **Facturación y control fiscal** *(Plan Pro y Plan Full)*: facturas, notas de entrega, notas de crédito, cotizaciones comerciales, integración con impresoras fiscales compatibles (multi-caja), reporte mensual de impuesto municipal y control por vendedor.
+5. **WhatsApp integrado con tu número** *(Add-on +$10/mes en cualquier plan)*: vinculación QR, widget de chat en vivo dentro de cada orden, notificaciones automáticas por evento y aprobación de presupuesto por palabra clave.
+6. **Concesionario y multi-sucursal** *(Plan Full)*: control de stock propio de motos por serial/modelo y venta de unidades por factura o nota de entrega; estructura multi-sucursal bajo una misma empresa y roles granulares por empleado.
+
+---
+
+## 4. Planes y Precios (USD · Pagos en Bs a tasa Dólar Oficial BCV)
+
+Todos los planes incluyen **15 días de prueba gratis**, **3 días de gracia** tras el vencimiento y actualizaciones continuas. Ningún plan base incluye WhatsApp; el **Add-on WhatsApp** se agrega opcionalmente por **+$10/mes por taller** a cualquiera de los tres planes.
+
+| Plan | Precio Mensual | Empleados activos máx. | Órdenes / mes | Módulos principales |
+|---|---:|---:|---:|---|
+| **Plan Arranque** | **$25 / mes** | 5 empleados activos | Hasta 80 órdenes/mes | Órdenes de trabajo, presupuestos, clientes/motos, monitores TV, pagos Bs/USD a tasa BCV, roles y soporte en línea en horario de oficina |
+| **Plan Pro** *(Recomendado)* | **$45 / mes** | 12 empleados activos | Ilimitadas | Todo Plan Arranque + Inventario multi-depósito, Compras/Proveedores, Facturación, Notas de entrega/crédito, Cotizaciones, Impresora fiscal, IGTF e impuesto municipal + soporte prioritario y onboarding asistido |
+| **Plan Full** | **$79 / mes** | Ilimitados | Ilimitadas | Todo Plan Pro + Módulo Concesionario (stock y venta de motos propias) + 20 % de descuento desde la 2.ª sucursal de la misma empresa |
+| **Add-on WhatsApp** | **+$10 / mes** | — | — | Vinculación QR con el número del taller, chat dentro de la orden, avisos automáticos y aprobación de presupuestos por WhatsApp |
+
+### Descuentos y reglas de cobro
+- **Pago en Bolívares:** calculado siempre a la **tasa Dólar Oficial BCV del día** (no tasa Euro). También se aceptan Zelle, USDT y efectivo USD acordado.
+- **Pago trimestral:** 10 % de descuento (Arranque $67,50 · Pro $121,50 · Full $213,30).
+- **Pago anual:** 2 meses gratis — se pagan 10 meses y se disfrutan 12 (Arranque $250 · Pro $450 · Full $790).
+- **Multi-sucursal:** 20 % de descuento en la licencia base desde la 2.ª sucursal de una misma empresa.
+
+---
+
+## 5. Preguntas frecuentes (FAQ)
+
+- **¿Cómo funciona el cobro en bolívares y qué tasa usan?**
+  Los planes están expresados en USD. Al pagar en bolívares por Pago Móvil o transferencia, el monto se calcula a la tasa Dólar Oficial del BCV del día (no a tasa Euro). También se acepta Zelle, USDT y efectivo acordado.
+- **¿Qué pasa si en el Plan Arranque supero los 5 empleados o las 80 órdenes al mes?**
+  El sistema avisa cuando el taller se acerca al límite del plan y puede actualizarse al Plan Pro ($45/mes) en cualquier momento para tener órdenes ilimitadas, hasta 12 empleados, inventario y facturación.
+- **¿Necesito computadoras costosas o servidor en el taller?**
+  No. KippFix funciona desde el navegador en cualquier laptop, PC o teléfono inteligente, incluso con datos móviles si falla el Wi-Fi del taller.
+- **¿El Add-on de WhatsApp ($10/mes) usa un número nuevo o el de mi taller?**
+  Usa el número de WhatsApp del propio taller, vinculándolo mediante un código QR desde la configuración del sistema.
+- **¿Cómo empiezo los 15 días de prueba gratis?**
+  Registrándose en línea en https://keepinagency.com/kippfix/app/users/register o solicitando una demostración presencial en Caracas o asesoría por nuestro único punto de contacto oficial (llamadas y WhatsApp) al +584228034663.

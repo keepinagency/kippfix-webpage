@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://kippfix.app/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://kippfix.app/assets/img/og-kippfix.png</image:loc>
+      <image:title>KippFix — Software para talleres de motos en Caracas y Venezuela</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kippfix.app/assets/img/monitor-preview-3col.png</image:loc>
+      <image:title>Monitor de órdenes de trabajo en vivo para TV de taller</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kippfix.app/assets/img/screen-calendario.png</image:loc>
+      <image:title>Calendario y carga diaria de citas y órdenes de taller</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kippfix.app/assets/img/screen-inventario.png</image:loc>
+      <image:title>Control de inventario multi-depósito de repuestos</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kippfix.app/assets/img/screen-compras.png</image:loc>
+      <image:title>Registro de compras y pagos a proveedores en USD y Bolívares</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kippfix.app/assets/img/screen-facturacion.png</image:loc>
+      <image:title>Facturación e impresión fiscal multi-caja en Venezuela</image:title>
+    </image:image>
+  </url>
+</urlset>

@@ -1,0 +1,25 @@
+# KippFix
+
+> Plataforma web de gestión integral para talleres mecánicos de motos y concesionarios en Caracas y toda Venezuela. Permite controlar órdenes de trabajo, mecánicos, monitores en vivo para TV, inventario de repuestos multi-depósito, compras a proveedores, cobros multimoneda en bolívares y divisas a tasa Dólar Oficial BCV, facturación fiscal y notificaciones automáticas por WhatsApp.
+
+## Datos clave del producto
+- **Sitio oficial:** https://kippfix.app/
+- **Registro (15 días de prueba gratis):** https://keepinagency.com/kippfix/app/users/register
+- **Acceso al sistema (Login):** https://keepinagency.com/kippfix/app/users/login
+- **Cobertura geográfica:** Toda Venezuela, con atención y demos presenciales con foco en Caracas.
+- **Moneda y facturación de suscripción:** Precios en USD; pagos aceptados en divisas (Zelle, USDT, efectivo) o en Bolívares calculados a la **tasa Dólar Oficial BCV del día** (no tasa Euro).
+
+## Planes y Precios (por taller / sucursal)
+- **Plan Arranque ($25/mes):** para talleres pequeños (1–3 mecánicos). Hasta 5 empleados activos, hasta 80 órdenes de trabajo al mes, órdenes/presupuestos, clientes y motos, cobros en Bs y USD con tasa BCV, monitores de taller en TV y roles.
+- **Plan Pro ($45/mes):** para talleres establecidos con repuestos y facturación. Hasta 12 empleados activos, órdenes de trabajo ilimitadas, todo lo de Arranque + inventario multi-depósito, compras a proveedores, bloqueo por falta de existencia, facturación, notas de entrega/crédito, cotizaciones, impresora fiscal, IGTF e impuesto municipal.
+- **Plan Full ($79/mes):** para concesionarios de motos y multi-sucursal. Empleados activos y órdenes ilimitados, todo lo de Pro + módulo Concesionario (inventario propio de motos y venta por factura/nota de entrega) y 20 % de descuento desde la 2.ª sucursal de la misma empresa.
+- **Add-on opcional WhatsApp Integrado (+$10/mes por taller):** disponible para cualquier plan. Vincula el número de WhatsApp del propio taller por QR, chat integrado dentro de cada orden, avisos automáticos por cambio de estado y aprobación de presupuestos respondiendo por WhatsApp.
+- **Descuentos por pago anticipado:** 10 % en pago trimestral; 2 meses gratis en pago anual (pagan 10 meses, disfrutan 12).
+
+## Documentación ampliada para asistentes y LLMs
+- [Contexto completo de KippFix (módulos, planes y preguntas frecuentes)](https://kippfix.app/llms-full.txt): detalle completo de capacidades, límites, reglas de cobro BCV y respuestas a preguntas frecuentes.
+
+## Contacto oficial
+- **Único número de contacto oficial (llamadas y WhatsApp):** https://wa.me/584228034663 (+584228034663)
+- **Correo de soporte:** soporte@keepinagency.com
+- **Instagram:** https://www.instagram.com/kippfixapp

@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="es-VE">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KippFix | Software para Talleres de Motos en Caracas y Venezuela</title>
+  <meta name="description" content="Sistema de gestión para talleres de motos en Caracas y toda Venezuela. Controla órdenes, monitores TV, inventario, cobros en Bs/USD a tasa Dólar Oficial BCV, facturación fiscal y WhatsApp desde $25/mes con 15 días gratis." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="author" content="KippFix" />
+  <meta name="geo.region" content="VE-A" />
+  <meta name="geo.placename" content="Caracas, Venezuela" />
+  <meta name="theme-color" content="#FFFFFF" />
+
+  <link rel="canonical" href="https://kippfix.app/" />
+  <link rel="alternate" hreflang="es-VE" href="https://kippfix.app/" />
+  <link rel="alternate" hreflang="x-default" href="https://kippfix.app/" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="icon" href="assets/img/KippFix_Iso.svg" type="image/svg+xml" />
+  <link rel="alternate icon" href="assets/img/isoKippFixLogo.ico" type="image/x-icon" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png" />
+  <link rel="alternate" type="text/plain" title="LLM Context" href="https://kippfix.app/llms.txt" />
+
+  <!-- Open Graph / WhatsApp / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="KippFix" />
+  <meta property="og:locale" content="es_VE" />
+  <meta property="og:title" content="KippFix — Software para Talleres de Motos en Caracas y Venezuela" />
+  <meta property="og:description" content="Ordena tu taller de motos, controla repuestos, cobra en Bs y divisas a tasa Dólar Oficial BCV y avisa a tus clientes por WhatsApp. Planes desde $25/mes con 15 días gratis." />
+  <meta property="og:url" content="https://kippfix.app/" />
+  <meta property="og:image" content="https://kippfix.app/assets/img/og-kippfix.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KippFix Backoffice — Monitor en vivo para talleres de motos desde $25/mes" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="KippFix — Software para Talleres de Motos en Caracas y Venezuela" />
+  <meta name="twitter:description" content="Órdenes, inventario, facturación fiscal, cobros a tasa oficial BCV y WhatsApp integrado desde $25/mes. 15 días gratis." />
+  <meta name="twitter:image" content="https://kippfix.app/assets/img/og-kippfix.png" />
+  <meta name="twitter:image:alt" content="KippFix Backoffice — Gestión de talleres de motos en Venezuela" />
+
+  <!-- Datos estructurados Schema.org (Organization, WebSite, SoftwareApplication, FAQPage) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://kippfix.app/#organization",
+        "name": "KippFix",
+        "legalName": "KippFix",
+        "url": "https://kippfix.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://kippfix.app/assets/img/KippFix_IsoLogo.png",
+          "width": 1200,
+          "height": 379
+        },
+        "email": "soporte@keepinagency.com",
+        "sameAs": [
+          "https://www.instagram.com/kippfixapp"
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+58-422-8034663",
+            "email": "soporte@keepinagency.com",
+            "contactType": "sales",
+            "description": "Único número de contacto oficial de KippFix (llamadas y WhatsApp).",
+            "areaServed": "VE",
+            "availableLanguage": ["es"]
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Caracas"
+          },
+          {
+            "@type": "Country",
+            "name": "Venezuela"
+          }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://kippfix.app/#website",
+        "url": "https://kippfix.app/",
+        "name": "KippFix",
+        "inLanguage": "es-VE",
+        "publisher": {
+          "@id": "https://kippfix.app/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://kippfix.app/#software",
+        "name": "KippFix Backoffice",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "es-VE",
+        "url": "https://kippfix.app/",
+        "screenshot": [
+          "https://kippfix.app/assets/img/monitor-preview-3col.png",
+          "https://kippfix.app/assets/img/screen-calendario.png",
+          "https://kippfix.app/assets/img/screen-inventario.png",
+          "https://kippfix.app/assets/img/screen-compras.png",
+          "https://kippfix.app/assets/img/screen-facturacion.png"
+        ],
+        "description": "Plataforma web de gestión para talleres de motos y concesionarios en Caracas y toda Venezuela: órdenes de trabajo, monitores TV, inventario multi-depósito, compras, cobros en Bs y USD a tasa Dólar Oficial BCV, facturación fiscal e integración con WhatsApp.",
+        "provider": {
+          "@id": "https://kippfix.app/#organization"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Caracas"
+          },
+          {
+            "@type": "Country",
+            "name": "Venezuela"
+          }
+        ],
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Plan Arranque",
+            "description": "Hasta 5 empleados activos y hasta 80 órdenes de trabajo al mes. Incluye 15 días de prueba gratis.",
+            "price": "25.00",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "25.00",
+              "priceCurrency": "USD",
+              "unitText": "MONTH"
+            },
+            "url": "https://keepinagency.com/kippfix/app/users/register?plan=arranque"
+          },
+          {
+            "@type": "Offer",
+            "name": "Plan Pro",
+            "description": "Hasta 12 empleados activos, órdenes ilimitadas, inventario multi-depósito, compras, facturación e impresora fiscal. Incluye 15 días de prueba gratis.",
+            "price": "45.00",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "45.00",
+              "priceCurrency": "USD",
+              "unitText": "MONTH"
+            },
+            "url": "https://keepinagency.com/kippfix/app/users/register?plan=pro"
+          },
+          {
+            "@type": "Offer",
+            "name": "Plan Full",
+            "description": "Empleados y órdenes ilimitadas, módulo Concesionario de motos y 20% de descuento desde la 2da sucursal. Incluye 15 días de prueba gratis.",
+            "price": "79.00",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "79.00",
+              "priceCurrency": "USD",
+              "unitText": "MONTH"
+            },
+            "url": "https://keepinagency.com/kippfix/app/users/register?plan=full"
+          },
+          {
+            "@type": "Offer",
+            "name": "Add-on WhatsApp Integrado",
+            "description": "Complemento opcional mensual para vincular el WhatsApp del taller por QR, chatear en órdenes y automatizar avisos y aprobaciones.",
+            "price": "10.00",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "10.00",
+              "priceCurrency": "USD",
+              "unitText": "MONTH"
+            },
+            "url": "https://kippfix.app/#planes"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://kippfix.app/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cómo funciona el cobro en bolívares y qué tasa usan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nuestros planes están expresados en USD. Cuando pagas en bolívares por Pago Móvil o transferencia, calculamos el monto exacto a la tasa Dólar Oficial del BCV del día (no a tasa Euro). También aceptamos Zelle, USDT y efectivo acordado."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué pasa si en el Plan Arranque supero los 5 empleados o las 80 órdenes al mes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El sistema te avisa cuando te acercas al límite de tu plan y puedes pasar al Plan Pro ($45/mes) en cualquier momento para contar con órdenes ilimitadas, hasta 12 empleados, inventario y facturación."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Necesito computadoras costosas o servidor en el taller?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. KippFix funciona desde el navegador en cualquier laptop, PC o teléfono inteligente, incluso con datos móviles si falla el Wi-Fi del taller."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿El Add-on de WhatsApp ($10/mes) usa un número nuevo o el de mi taller?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usa el número de WhatsApp de tu propio taller: lo vinculas escaneando un código QR desde tu configuración y desde ahí envías avisos automáticos y recibes aprobaciones directo en cada orden."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo empiezo los 15 días de prueba gratis?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Haz clic en Prueba 15 días gratis para registrarte en línea en minutos, o contáctanos al +58 422-8034663 (nuestro único punto de contacto para llamadas y WhatsApp) si prefieres que uno de nuestros asesores haga una demo corta en tu taller."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="KippFix Inicio">
+        <img src="assets/img/KippFix_IsoLogo.png" alt="KippFix — Plataforma de Gestión de Talleres Mecánicos" class="brand-logo" width="146" height="46" />
+      </a>
+
+      <nav class="nav-links" id="navMenu" aria-label="Navegación principal">
+        <a href="#beneficios">Beneficios</a>
+        <a href="#modulos">Módulos</a>
+        <a href="#planes">Planes y Precios</a>
+        <a href="#faq">Preguntas</a>
+        <div class="nav-actions-mobile">
+          <a href="https://keepinagency.com/kippfix/app/users/login" class="btn btn-ghost">
+            <i class="fa-solid fa-right-to-bracket"></i> Iniciar sesión
+          </a>
+          <a href="https://keepinagency.com/kippfix/app/users/register" class="btn btn-primary">
+            Prueba 15 días gratis <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://keepinagency.com/kippfix/app/users/login" class="btn btn-ghost">Iniciar sesión</a>
+        <a href="https://keepinagency.com/kippfix/app/users/register" class="btn btn-primary">
+          Prueba 15 días gratis <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Scene (inspirado en 01-login.html con circuitos, pulsos, partículas y showcase multi-pantalla) -->
+    <section class="hero-scene">
+      <svg class="deco" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="gA" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stop-color="#f5a524" />
+            <stop offset="1" stop-color="#f7c56b" />
+          </linearGradient>
+          <linearGradient id="gB" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stop-color="#2f8fd0" />
+            <stop offset="1" stop-color="#7cc9e6" />
+          </linearGradient>
+          <radialGradient id="glowA" cx=".5" cy=".5" r=".5">
+            <stop offset="0" stop-color="#f5a524" class="glow-in" />
+            <stop offset="1" stop-color="#f5a524" stop-opacity="0" />
+          </radialGradient>
+          <radialGradient id="glowB" cx=".5" cy=".5" r=".5">
+            <stop offset="0" stop-color="#32a7d2" class="glow-in" />
+            <stop offset="1" stop-color="#32a7d2" stop-opacity="0" />
+          </radialGradient>
+          <linearGradient id="shineG" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#fff" stop-opacity="0" />
+            <stop offset=".5" stop-color="#fff" stop-opacity="1" />
+            <stop offset="1" stop-color="#fff" stop-opacity="0" />
+          </linearGradient>
+          <clipPath id="bandsClip">
+            <polygon points="0,300 640,0 760,0 0,380" />
+            <polygon points="0,395 790,0 830,0 0,428" />
+            <polygon points="1600,640 1600,720 900,1000 760,1000" />
+            <polygon points="1600,595 1600,625 715,1000 670,1000" />
+          </clipPath>
+        </defs>
+
+        <!-- Orbes de luz -->
+        <circle class="orb orb-a" cx="420" cy="560" r="420" fill="url(#glowA)" />
+        <circle class="orb orb-b" cx="1200" cy="420" r="480" fill="url(#glowB)" />
+
+        <!-- Circuitos generados en JS -->
+        <g id="circuits"></g>
+
+        <!-- Franjas diagonales -->
+        <g class="band band-tl">
+          <polygon class="g1" points="-40,-40 760,-40 -40,350" />
+          <polygon class="amber" points="-40,319 680,-19 800,-19 -40,399" fill="url(#gA)" />
+          <polygon class="blue" points="-40,415 830,-20 870,-20 -40,448" fill="url(#gB)" />
+          <polygon class="g2" points="-40,461 890,-21 1040,-21 -40,541" />
+          <line class="hair-a" x1="-40" y1="581" x2="1120" y2="-21" />
+        </g>
+
+        <g class="band band-br">
+          <polygon class="g1" points="1640,1040 1640,680 860,1040" />
+          <polygon class="amber" points="1640,624 1640,704 800,1040 660,1040" fill="url(#gA)" />
+          <polygon class="blue" points="1640,577 1640,607 615,1040 570,1040" fill="url(#gB)" />
+          <line class="hair-b" x1="438" y1="1040" x2="1640" y2="450" />
+        </g>
+
+        <!-- Destello animado -->
+        <g clip-path="url(#bandsClip)">
+          <g transform="rotate(-26 800 500)">
+            <rect class="shine" x="-300" y="-600" width="220" height="2200" fill="url(#shineG)" />
+          </g>
+        </g>
+
+        <!-- Partículas flotantes -->
+        <g id="particles"></g>
+      </svg>
+
+      <div class="container hero-layout">
+        <!-- Columna izquierda: claim + CTAs sobre tarjeta glassmorphic de alto contraste -->
+        <div class="hero-copy glass-card hero-copy-card">
+          <span class="hero-pill">
+            <i class="fa-solid fa-motorcycle"></i>
+            Talleres de motos en Caracas y toda Venezuela · Tasa Dólar Oficial BCV
+          </span>
+
+          <h1>La herramienta que necesita <span>todo taller</span> para crecer sin desorden.</h1>
+
+          <p class="hero-lead">
+            Controla órdenes de trabajo, mecánicos, inventario de repuestos, cobros en bolívares y divisas,
+            facturación fiscal y avisos por WhatsApp desde cualquier pantalla, <strong>desde $25 al mes</strong>.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="https://keepinagency.com/kippfix/app/users/register" class="btn btn-cyan btn-lg">
+              Crear cuenta gratis (15 días) <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <button type="button" class="btn btn-glass btn-lg js-whatsapp-cta" data-plan="demo">
+              <i class="fa-brands fa-whatsapp"></i> Pedir demo en tu taller
+            </button>
+          </div>
+
+          <ul class="hero-checks">
+            <li><i class="fa-solid fa-circle-check"></i> 15 días de prueba sin tarjeta</li>
+            <li><i class="fa-solid fa-circle-check"></i> Cobro en Bs a tasa Dólar Oficial BCV</li>
+            <li><i class="fa-solid fa-circle-check"></i> 5 pantallas reales listas para explorar</li>
+          </ul>
+        </div>
+
+        <!-- Columna derecha: Galería interactiva multi-screenshot estilo glass card -->
+        <div class="hero-stage-wrap">
+          <div class="glass-card showcase-card" id="heroShowcase">
+            <!-- Barra superior del visor -->
+            <div class="showcase-head">
+              <div class="showcase-title">
+                <span class="bar"></span>
+                <div>
+                  <strong id="stageTitle">Monitor de taller en vivo (TV)</strong>
+                  <small id="stageDesc">Visualiza en tiempo real qué moto atiende cada mecánico y su estado.</small>
+                </div>
+              </div>
+              <div class="showcase-nav">
+                <button type="button" class="icon-btn" id="stagePrev" aria-label="Pantalla anterior">
+                  <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <span class="stage-counter" id="stageCounter">1 / 5</span>
+                <button type="button" class="icon-btn" id="stageNext" aria-label="Siguiente pantalla">
+                  <i class="fa-solid fa-chevron-right"></i>
+                </button>
+                <button type="button" class="icon-btn icon-btn-zoom" id="stageZoom" aria-label="Ampliar pantalla" title="Ver pantalla completa">
+                  <i class="fa-solid fa-expand"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Pestañas de pantallas -->
+            <div class="screen-tabs" role="tablist" aria-label="Pantallas del sistema KippFix">
+              <button type="button" class="screen-tab is-active" role="tab" aria-selected="true"
+                data-index="0"
+                data-src="assets/img/monitor-preview-3col.png"
+                data-title="Monitor de taller en vivo (TV)"
+                data-desc="Visualiza en tiempo real qué moto atiende cada mecánico y su estado.">
+                <i class="fa-solid fa-tv"></i> Monitor TV
+              </button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false"
+                data-index="1"
+                data-src="assets/img/screen-calendario.png"
+                data-title="Calendario y carga diaria de órdenes"
+                data-desc="Planifica citas, filtra por mecánico o estado y controla las entregas del día.">
+                <i class="fa-regular fa-calendar-days"></i> Calendario
+              </button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false"
+                data-index="2"
+                data-src="assets/img/screen-inventario.png"
+                data-title="Inventario multi-depósito en tiempo real"
+                data-desc="Controla existencias por ubicación, valor a costo, traslados y stock por reponer.">
+                <i class="fa-solid fa-boxes-stacked"></i> Inventario
+              </button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false"
+                data-index="3"
+                data-src="assets/img/screen-compras.png"
+                data-title="Compras y pagos a proveedores"
+                data-desc="Registra facturas de compra en USD/Bs BCV, abonos y cuentas por pagar.">
+                <i class="fa-solid fa-cart-shopping"></i> Compras
+              </button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false"
+                data-index="4"
+                data-src="assets/img/screen-facturacion.png"
+                data-title="Facturación e impresora fiscal"
+                data-desc="Emite facturas y notas en Bs/USD con soporte multi-caja e impresora fiscal.">
+                <i class="fa-solid fa-file-invoice-dollar"></i> Facturación
+              </button>
+            </div>
+
+            <!-- Pantalla principal activa + tarjetas secundarias superpuestas -->
+            <div class="stage-viewport">
+              <button type="button" class="stage-main-btn" id="stageImageBtn" aria-label="Ampliar captura actual">
+                <img id="stageImage" src="assets/img/monitor-preview-3col.png" alt="Monitor de taller en vivo (TV)" class="stage-img" />
+                <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Ampliar</span>
+              </button>
+
+              <!-- Badges flotantes con look 01-login -->
+              <div class="hud-chip hud-top">
+                <i class="fa-solid fa-arrows-rotate"></i>
+                <div>
+                  <small>Tasa Oficial BCV</small>
+                  <strong>Cálculo USD / Bs automático</strong>
+                </div>
+              </div>
+              <div class="hud-chip hud-bot">
+                <i class="fa-brands fa-whatsapp"></i>
+                <div>
+                  <small>Add-on opcional +$10/mes</small>
+                  <strong>Aprobación y avisos por WhatsApp</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tira de miniaturas simultáneas (muestra las 5 pantallas a la vez en el banner) -->
+            <div class="thumb-strip" aria-label="Vista rápida de pantallas">
+              <button type="button" class="thumb-item is-active" data-index="0">
+                <img src="assets/img/monitor-preview-3col.png" alt="Monitor TV" />
+                <span>Monitor TV</span>
+              </button>
+              <button type="button" class="thumb-item" data-index="1">
+                <img src="assets/img/screen-calendario.png" alt="Calendario" />
+                <span>Calendario</span>
+              </button>
+              <button type="button" class="thumb-item" data-index="2">
+                <img src="assets/img/screen-inventario.png" alt="Inventario" />
+                <span>Inventario</span>
+              </button>
+              <button type="button" class="thumb-item" data-index="3">
+                <img src="assets/img/screen-compras.png" alt="Compras" />
+                <span>Compras</span>
+              </button>
+              <button type="button" class="thumb-item" data-index="4">
+                <img src="assets/img/screen-facturacion.png" alt="Facturación" />
+                <span>Facturación</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dolores reales -->
+    <section class="section section-light" id="beneficios">
+      <div class="container">
+        <div class="section-head">
+          <span class="tag">El problema diario</span>
+          <h2>Lo que hoy te hace perder dinero y tiempo en el taller</h2>
+          <p>Si todavía manejas tu taller con cuadernos, talonarios o un Excel desactualizado, estos 4 frenos te están costando plata:</p>
+        </div>
+
+        <div class="grid-4">
+          <article class="kf-card pain-card">
+            <div class="icon-box warn"><i class="fa-solid fa-clipboard-list"></i></div>
+            <h3>Motos paradas sin dueño claro</h3>
+            <p>Órdenes traspapeladas, mecánicos sin asignación visible y motos ocupando espacio sin seguimiento de estado.</p>
+          </article>
+          <article class="kf-card pain-card">
+            <div class="icon-box err"><i class="fa-solid fa-gears"></i></div>
+            <h3>Repuestos que desaparecen</h3>
+            <p>Piezas entregadas sin descontar existencia, compras sin conciliar y diferencias entre lo que entra y lo que se cobra.</p>
+          </article>
+          <article class="kf-card pain-card">
+            <div class="icon-box blue"><i class="fa-solid fa-coins"></i></div>
+            <h3>Cuentas en Bs y dólares a mano</h3>
+            <p>Abonos parciales olvidados, motos entregadas con saldo pendiente y cálculo manual cada vez que cambia el BCV.</p>
+          </article>
+          <article class="kf-card pain-card">
+            <div class="icon-box wa"><i class="fa-brands fa-whatsapp"></i></div>
+            <h3>Clientes preguntando cada hora</h3>
+            <p>Llamadas y mensajes pidiendo estatus o aprobaciones verbales de presupuesto que luego generan reclamos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Módulos reales -->
+    <section class="section section-tint" id="modulos">
+      <div class="container">
+        <div class="section-head">
+          <span class="tag">Backoffice modular</span>
+          <h2>Módulos reales pensados para la operación diaria de tu taller</h2>
+          <p>Empieza por lo esencial y activa inventario, facturación o WhatsApp conforme crece tu operación.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="kf-card module-card">
+            <div class="mod-top">
+              <span class="mod-badge">Todos los planes</span>
+              <h3>Órdenes de trabajo y monitores TV</h3>
+            </div>
+            <p>Controla cada moto desde la recepción hasta la entrega: asignación a mecánicos, presupuestos imprimibles, aprobación e historial completo.</p>
+            <ul>
+              <li>Monitor en vivo para proyectar en TV o pantalla</li>
+              <li>Calendario de carga diaria y estados claros</li>
+              <li>Términos y condiciones configurables por taller</li>
+            </ul>
+          </article>
+
+          <article class="kf-card module-card">
+            <div class="mod-top">
+              <span class="mod-badge">Todos los planes</span>
+              <h3>Pagos multimoneda y tasa BCV</h3>
+            </div>
+            <p>Registra pagos en Efectivo Bs, Divisas, Pago Móvil o transferencia con conversión automática a tasa BCV y reparto FIFO de abonos.</p>
+            <ul>
+              <li>Control exacto de cuentas por cobrar</li>
+              <li>Verificación de pagos y cierres de caja</li>
+              <li>Soporte de Contribuyente Especial (IGTF)</li>
+            </ul>
+          </article>
+
+          <article class="kf-card module-card">
+            <div class="mod-top">
+              <span class="mod-badge pro">Plan Pro y Full</span>
+              <h3>Inventario multi-depósito y compras</h3>
+            </div>
+            <p>Administra repuestos, categorías, marcas, ubicaciones en almacén y compras a proveedores sin fugas ni ventas sin stock.</p>
+            <ul>
+              <li>Bloqueo opcional si no hay existencia disponible</li>
+              <li>Traslados entre depósitos y alertas de reposición</li>
+              <li>Cuentas por pagar y pagos a proveedores</li>
+            </ul>
+          </article>
+
+          <article class="kf-card module-card">
+            <div class="mod-top">
+              <span class="mod-badge pro">Plan Pro y Full</span>
+              <h3>Facturación y control fiscal</h3>
+            </div>
+            <p>Emite facturas, notas de entrega, notas de crédito y cotizaciones comerciales desde la orden o por mostrador.</p>
+            <ul>
+              <li>Conexión con impresoras fiscales compatibles</li>
+              <li>Reporte mensual de impuesto municipal</li>
+              <li>Asignación y seguimiento por vendedor</li>
+            </ul>
+          </article>
+
+          <article class="kf-card module-card highlight-wa">
+            <div class="mod-top">
+              <span class="mod-badge wa">Add-on +$10 / mes</span>
+              <h3>WhatsApp integrado en tu número</h3>
+            </div>
+            <p>Vincula el WhatsApp del taller escaneando un QR. Chatea dentro de cada orden y automatiza notificaciones clave.</p>
+            <ul>
+              <li>Aviso automático al aprobar, asignar o terminar moto</li>
+              <li>Aprobación de presupuesto respondiendo por WhatsApp</li>
+              <li>Historial de mensajes ligado a la orden</li>
+            </ul>
+          </article>
+
+          <article class="kf-card module-card">
+            <div class="mod-top">
+              <span class="mod-badge full">Plan Full</span>
+              <h3>Concesionario y multi-sucursal</h3>
+            </div>
+            <p>Para talleres que además venden motos propias o gestionan varias sedes bajo la misma empresa.</p>
+            <ul>
+              <li>Stock propio de motos por serial y modelo</li>
+              <li>Venta de unidades por factura o nota de entrega</li>
+              <li>Roles y permisos estrictos por área</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-head">
+          <span class="tag">Arranque rápido</span>
+          <h2>Operando en tu taller hoy mismo en 3 pasos</h2>
+          <p>Pensado para que ni tú ni tu equipo pierdan días configurando.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3>Regístrate o agenda demo</h3>
+            <p>Activa tus <strong>15 días gratis</strong> en línea o solicita una demostración rápida presencial en tu taller.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3>Configura en 30 minutos</h3>
+            <p>Nuestro soporte en línea te acompaña para cargar cuentas de cobro, mecánicos y tus servicios base.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3>Controla desde cualquier lugar</h3>
+            <p>Registra motos, aprueba presupuestos, descuenta repuestos y cobra en Bs o USD sin perder el rastro.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planes y Precios (Dark Glassmorphic estilo 01-login.html) -->
+    <section class="section section-pricing" id="planes">
+      <div class="container">
+        <div class="section-head light">
+          <span class="tag tag-amber">Precios en USD · Bolívares a tasa Dólar Oficial BCV</span>
+          <h2>Planes hechos para el tamaño real de tu taller</h2>
+          <p>Comienza desde <strong>$25/mes</strong> con 15 días de prueba gratis. Suma WhatsApp cuando lo necesites por solo <strong>+$10/mes</strong>.</p>
+        </div>
+
+        <div class="pricing-controls">
+          <div class="cycle-switch" role="group" aria-label="Frecuencia de pago">
+            <button type="button" class="cycle-btn is-active" data-cycle="monthly">Mensual</button>
+            <button type="button" class="cycle-btn" data-cycle="quarterly">Trimestral <span class="save-pill">-10%</span></button>
+            <button type="button" class="cycle-btn" data-cycle="annual">Anual <span class="save-pill">2 meses gratis</span></button>
+          </div>
+
+          <label class="addon-toggle" for="whatsappAddonToggle">
+            <input type="checkbox" id="whatsappAddonToggle" />
+            <span class="toggle-track" aria-hidden="true"></span>
+            <span class="addon-label">
+              <strong>+ Agregar WhatsApp Integrado</strong>
+              <small>+$10/mes en cualquier plan</small>
+            </span>
+          </label>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Plan Arranque -->
+          <article class="glass-card price-card" data-plan="arranque" data-base="25">
+            <div class="price-header">
+              <h3>Plan Arranque</h3>
+              <p>Para talleres pequeños de 1 a 3 mecánicos que quieren dejar el cuaderno.</p>
+            </div>
+            <div class="price-amount">
+              <div class="amount-row">
+                <span class="currency">$</span>
+                <span class="amount-value js-price">25</span>
+                <span class="period js-period">/ mes</span>
+              </div>
+              <p class="billing-note js-note">1 taller · Pago en USD o Bs a tasa oficial BCV</p>
+            </div>
+            <ul class="price-features">
+              <li><strong>Hasta 5 empleados activos</strong></li>
+              <li><strong>Hasta 80 órdenes de trabajo / mes</strong></li>
+              <li>Órdenes, clientes, motos y presupuestos</li>
+              <li>Cobros en Bs y divisas con tasa BCV</li>
+              <li>Monitores de taller (TV) y roles</li>
+              <li>Soporte en línea (horario oficina)</li>
+              <li class="js-wa-item is-off">WhatsApp integrado (Add-on +$10/mes)</li>
+            </ul>
+            <div class="price-actions">
+              <a href="https://keepinagency.com/kippfix/app/users/register?plan=arranque" class="btn btn-glass btn-block js-register-link">
+                Probar 15 días gratis
+              </a>
+              <button type="button" class="btn btn-link-dark js-whatsapp-cta" data-plan="Plan Arranque">
+                <i class="fa-brands fa-whatsapp"></i> Consultar por WhatsApp
+              </button>
+            </div>
+          </article>
+
+          <!-- Plan Pro -->
+          <article class="glass-card price-card is-featured" data-plan="pro" data-base="45">
+            <div class="popular-ribbon">RECOMENDADO</div>
+            <div class="price-header">
+              <h3>Plan Pro</h3>
+              <p>Para talleres establecidos con venta de repuestos y facturación.</p>
+            </div>
+            <div class="price-amount">
+              <div class="amount-row">
+                <span class="currency">$</span>
+                <span class="amount-value js-price">45</span>
+                <span class="period js-period">/ mes</span>
+              </div>
+              <p class="billing-note js-note">1 taller · Pago en USD o Bs a tasa oficial BCV</p>
+            </div>
+            <ul class="price-features">
+              <li><strong>Hasta 12 empleados activos</strong></li>
+              <li><strong>Órdenes de trabajo ilimitadas</strong></li>
+              <li>Todo lo del Plan Arranque</li>
+              <li><strong>Inventario multi-depósito y compras</strong></li>
+              <li><strong>Facturación, notas de entrega y crédito</strong></li>
+              <li>Impresora fiscal, IGTF e impuesto municipal</li>
+              <li>Soporte prioritario + onboarding asistido</li>
+              <li class="js-wa-item is-off">WhatsApp integrado (Add-on +$10/mes)</li>
+            </ul>
+            <div class="price-actions">
+              <a href="https://keepinagency.com/kippfix/app/users/register?plan=pro" class="btn btn-cyan btn-block js-register-link">
+                Empezar prueba gratis <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <button type="button" class="btn btn-link-dark js-whatsapp-cta" data-plan="Plan Pro">
+                <i class="fa-brands fa-whatsapp"></i> Agendar demo Plan Pro
+              </button>
+            </div>
+          </article>
+
+          <!-- Plan Full -->
+          <article class="glass-card price-card" data-plan="full" data-base="79">
+            <div class="price-header">
+              <h3>Plan Full</h3>
+              <p>Para concesionarios de motos, talleres grandes y multi-sucursal.</p>
+            </div>
+            <div class="price-amount">
+              <div class="amount-row">
+                <span class="currency">$</span>
+                <span class="amount-value js-price">79</span>
+                <span class="period js-period">/ mes</span>
+              </div>
+              <p class="billing-note js-note">Por taller · -20% en sucursales adicionales</p>
+            </div>
+            <ul class="price-features">
+              <li><strong>Empleados activos ilimitados</strong></li>
+              <li><strong>Órdenes de trabajo ilimitadas</strong></li>
+              <li>Todo lo del Plan Pro</li>
+              <li><strong>Módulo Concesionario</strong> (stock propio de motos)</li>
+              <li>Venta de motos por factura o nota de entrega</li>
+              <li><strong>20 % de descuento</strong> desde la 2.ª sucursal</li>
+              <li>Acompañamiento prioritario multi-sede</li>
+              <li class="js-wa-item is-off">WhatsApp integrado (Add-on +$10/mes)</li>
+            </ul>
+            <div class="price-actions">
+              <a href="https://keepinagency.com/kippfix/app/users/register?plan=full" class="btn btn-glass btn-block js-register-link">
+                Probar Plan Full
+              </a>
+              <button type="button" class="btn btn-link-dark js-whatsapp-cta" data-plan="Plan Full">
+                <i class="fa-brands fa-whatsapp"></i> Hablar con un asesor
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="glass-card addon-banner">
+          <div>
+            <strong><i class="fa-brands fa-whatsapp"></i> ¿Quieres avisos automáticos y aprobación de presupuestos por WhatsApp?</strong>
+            <p>Agrega el <strong>Add-on WhatsApp (+$10/mes por taller)</strong> a cualquiera de los planes. Se conecta con tu mismo número escaneando un QR.</p>
+          </div>
+          <button type="button" class="btn btn-wa-solid js-whatsapp-cta" data-plan="Add-on WhatsApp">
+            Consultar Add-on WhatsApp
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-light" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head">
+          <span class="tag">Preguntas frecuentes</span>
+          <h2>Resolvemos tus dudas antes de empezar</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>¿Cómo funciona el cobro en bolívares y qué tasa usan?</summary>
+            <p>Nuestros planes están expresados en USD. Cuando pagas en bolívares por Pago Móvil o transferencia, calculamos el monto exacto a la <strong>tasa Dólar Oficial del BCV del día</strong> (no a tasa Euro). También aceptamos Zelle, USDT y efectivo acordado.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Qué pasa si en el Plan Arranque supero los 5 empleados o las 80 órdenes al mes?</summary>
+            <p>El sistema te avisa cuando te acercas al límite de tu plan y puedes pasar al <strong>Plan Pro ($45/mes)</strong> en cualquier momento para contar con órdenes ilimitadas, hasta 12 empleados, inventario y facturación.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Necesito computadoras costosas o servidor en el taller?</summary>
+            <p>No. KippFix funciona desde el navegador en cualquier laptop, PC o teléfono inteligente, incluso con datos móviles si falla el Wi-Fi del taller.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿El Add-on de WhatsApp ($10/mes) usa un número nuevo o el de mi taller?</summary>
+            <p>Usa el <strong>número de WhatsApp de tu propio taller</strong>: lo vinculas escaneando un código QR desde tu configuración y desde ahí envías avisos automáticos y recibes aprobaciones directo en cada orden.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Cómo empiezo los 15 días de prueba gratis?</summary>
+            <p>Haz clic en <em>Prueba 15 días gratis</em> para registrarte en línea en minutos, o contáctanos al <a href="https://wa.me/584228034663" target="_blank" rel="noopener noreferrer">+58 422-8034663</a> (nuestro único punto de contacto para llamadas y WhatsApp) si prefieres que uno de nuestros asesores haga una demo corta en tu taller.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="cta-final">
+      <div class="container cta-final-inner">
+        <div>
+          <h2>Pon en orden tu taller de motos hoy mismo</h2>
+          <p>Activa tus 15 días gratis sin compromiso o agenda una demostración en tu taller.</p>
+        </div>
+        <div class="cta-final-btns">
+          <a href="https://keepinagency.com/kippfix/app/users/register" class="btn btn-cyan btn-lg">
+            Crear cuenta gratis <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <button type="button" class="btn btn-glass btn-lg js-whatsapp-cta" data-plan="Demo en taller">
+            <i class="fa-brands fa-whatsapp"></i> Escribir por WhatsApp
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/img/KippFix_Iso.svg" alt="KippFix" width="40" height="40" class="footer-iso" />
+        <div>
+          <strong>KippFix</strong>
+          <small>Software para talleres de motos · Caracas y toda Venezuela</small>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#planes">Planes</a>
+        <a href="#modulos">Módulos</a>
+        <a href="https://keepinagency.com/kippfix/app/users/login">Iniciar sesión</a>
+        <a href="https://keepinagency.com/kippfix/app/users/register">Registro</a>
+        <a href="https://wa.me/584228034663" target="_blank" rel="noopener noreferrer" aria-label="Único punto de contacto oficial (llamadas y WhatsApp): +584228034663">
+          <i class="fa-brands fa-whatsapp"></i> +58 422-8034663
+        </a>
+        <a href="mailto:soporte@keepinagency.com">soporte@keepinagency.com</a>
+        <a href="https://www.instagram.com/kippfixapp" target="_blank" rel="noopener noreferrer" aria-label="Instagram de KippFix">
+          <i class="fa-brands fa-instagram"></i> @kippfixapp
+        </a>
+      </div>
+      <p class="footer-copy">© <span id="currentYear"></span> KippFix. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp (estilo animado de 01-login.html) -->
+  <button type="button" class="wa-fab js-whatsapp-cta" data-plan="asesor" aria-label="Escríbenos por WhatsApp">
+    <span class="wa-lbl">
+      <b>¿Quieres una demo?</b>
+      <small>Escríbenos por WhatsApp</small>
+    </span>
+    <span class="wa-btn"><i class="fa-brands fa-whatsapp"></i></span>
+  </button>
+
+  <!-- Lightbox modal para ver screenshots a tamaño completo -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-labelledby="lightboxTitle">
+    <div class="lightbox-backdrop" id="lightboxCloseBg"></div>
+    <div class="glass-card lightbox-dialog">
+      <div class="lightbox-head">
+        <div>
+          <strong id="lightboxTitle">Pantalla de KippFix</strong>
+          <small id="lightboxDesc"></small>
+        </div>
+        <button type="button" class="icon-btn" id="lightboxClose" aria-label="Cerrar vista ampliada">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <img id="lightboxImg" src="assets/img/monitor-preview-3col.png" alt="Captura de pantalla KippFix" />
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

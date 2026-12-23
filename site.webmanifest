@@ -1,0 +1,23 @@
+{
+  "name": "KippFix — Gestión de Talleres de Motos",
+  "short_name": "KippFix",
+  "description": "Sistema de gestión para talleres de motos en Caracas y toda Venezuela: órdenes de trabajo, inventario, cobros en Bs/USD a tasa BCV, facturación fiscal y WhatsApp.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#14161c",
+  "theme_color": "#ffffff",
+  "lang": "es-VE",
+  "icons": [
+    {
+      "src": "assets/img/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
